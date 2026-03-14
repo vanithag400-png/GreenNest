@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plants Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+<header>
+
+<div class="top-header">
+    <img src="images/GNlogo.jpeg" alt="GreenNest Logo">
+    <span>GreenNest</span>
+</div>
+
+</header>
+
+
+<nav class="menu-buttons">
+
+<a href="index.html">Home</a>
+<a href="plants.html">Plants</a>
+<a href="plant-tree.html">Plant a Tree</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a href="cart.html">Cart 🛒</a>
+
+</nav>
+<h1 class="page-title">Our Plants</h1>
+
+<div class="search-bar">
+<input type="text" id="search" placeholder="Search plants...">
+</div>
+
+<div class="filter">
+<button onclick="filterPlants('all')">All</button>
+<button onclick="filterPlants('Indoor')">Indoor</button>
+<button onclick="filterPlants('Outdoor')">Outdoor</button>
+<button onclick="filterPlants('Medicinal')">Medicinal</button>
+</div>
+
+<div id="plantContainer" class="plant-grid"></div>
+
+<div id="plantModal" class="modal">
+
+<div class="modal-content">
+
+<span class="close" onclick="closeModal()">&times;</span>
+
+<img id="modalImage">
+
+<h2 id="modalName"></h2>
+
+<p id="modalDesc"></p>
+
+<p id="modalPrice"></p>
+
+<button onclick="addToCart()">Add to Cart</button>
+
+</div>
+
+</div>
+<footer>
+
+<p>🌱 Plant today, breathe tomorrow</p>
+
+<p>GreenNest Nursery © 2026</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

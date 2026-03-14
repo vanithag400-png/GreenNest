@@ -1,0 +1,661 @@
+/* =========================
+GLOBAL STYLES
+========================= */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+background:hsl(98, 100%, 81%);
+color:#333333;
+}
+
+/* =========================
+NAVBAR
+========================= */
+
+/* =========================
+NAVBAR
+========================= */
+
+/* GREEN HEADER */
+
+.top-header{
+background:#1ba321;
+display:flex;
+align-items:center;
+padding:18px 20px;
+gap:10px;
+color:white;
+font-size:22px;
+font-weight:bold;
+}
+
+.top-header img{
+height:50px;
+width:50px;
+border-radius:50%;
+}
+
+
+/* BUTTON MENU */
+
+.menu-buttons{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:12px;
+margin-top:40px;
+}
+
+.menu-buttons a{
+background:#1ba321;
+color:white;
+padding:8px 18px;
+border-radius:25px;
+text-decoration:none;
+font-weight:500;
+}
+
+@media(max-width:768px){
+
+.menu-buttons a{
+width:30%;
+text-align:center;
+}
+
+}
+/* =========================
+HERO SECTION
+========================= */
+
+.hero{
+height:85vh;
+background-image:url("https://images.unsplash.com/photo-1466692476868-aef1dfb1e735");
+background-size:cover;
+background-position:center;
+display:flex;
+flex-direction:column;
+justify-content:flex-start;
+padding-top:10px;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:25px;
+}
+
+.btn{
+padding:14px 30px;
+background:#1ba321;
+color:white;
+text-decoration:none;
+border-radius:8px;
+font-size:18px;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#1ba321;
+}
+
+/* =========================
+PAGE TITLES
+========================= */
+
+.page-title{
+text-align:center;
+margin-top:100px;
+margin-bottom:30px;
+font-size:40px;
+color:#1ba321;
+}
+
+/* =========================
+SEARCH BAR
+========================= */
+
+.search-bar{
+text-align:center;
+margin:30px;
+}
+
+.search-bar input{
+padding:12px;
+width:300px;
+border-radius:8px;
+border:1px solid #ccc;
+font-size:16px;
+}
+
+/* =========================
+FILTER BUTTONS
+========================= */
+
+.filter{
+text-align:center;
+margin-bottom:30px;
+}
+
+.filter button{
+margin:5px;
+padding:10px 20px;
+border:none;
+border-radius:6px;
+background:#1ba321;
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+.filter button:hover{
+background:#1ba321;
+}
+
+/* =========================
+PLANT GRID
+========================= */
+
+.plant-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+padding:40px 8%;
+}
+
+/* =========================
+PLANT CARD
+========================= */
+
+.plant-card{
+background:white;
+border-radius:12px;
+padding:20px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.plant-card:hover{
+transform:translateY(-8px);
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.plant-card img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+.plant-card h3{
+margin-bottom:8px;
+color:#1ba321;
+}
+
+.plant-card p{
+font-size:15px;
+margin-bottom:10px;
+}
+
+.plant-card button{
+padding:10px 18px;
+border:none;
+border-radius:6px;
+background:#1ba321;
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+.plant-card button:hover{
+background:#1ba321;
+}
+
+/* =========================
+ABOUT SECTION
+========================= */
+
+.about{
+max-width:800px;
+margin:40px auto;
+line-height:1.8;
+font-size:18px;
+text-align:center;
+padding:20px;
+}
+
+/* =========================
+CONTACT PAGE
+========================= */
+
+.contact-container{
+display:flex;
+flex-wrap:wrap;
+gap:40px;
+justify-content:center;
+padding:50px;
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:15px;
+width:300px;
+}
+
+form input, form textarea{
+padding:10px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+form button{
+padding:12px;
+background:#1ba321;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+.contact-info{
+font-size:18px;
+line-height:2;
+}
+
+/* =========================
+FOOTER
+========================= */
+
+footer{
+background:#1ba321;
+color:white;
+text-align:center;
+padding:18px;
+margin-top:40px;
+font-size:16px;
+}
+
+/* =========================
+MOBILE RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:35px;
+}
+
+.navbar ul{
+gap:15px;
+font-size:14px;
+}
+
+}
+.hero{
+height:90vh;
+background:url("images/plants/plant1.jpg") center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+position:relative;
+animation:zoomHero 12s infinite alternate;
+}
+
+.hero-overlay{
+background:rgba(146, 55, 28, 0.39);
+padding:60px;
+border-radius:12px;
+text-align:center;
+color:rgb(255, 255, 255);
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:22px;
+margin-bottom:20px;
+}
+
+@keyframes zoomHero{
+from{background-size:100%;}
+to{background-size:110%;}
+}
+.modal{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+justify-content:center;
+align-items:center;
+}
+
+.modal-content{
+background:white;
+padding:30px;
+border-radius:10px;
+text-align:center;
+width:350px;
+}
+
+.modal-content img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.close{
+float:right;
+font-size:24px;
+cursor:pointer;
+}
+.plant-card{
+
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 10px 20px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.plant-card:hover{
+transform:translateY(-10px);
+}
+
+.plant-card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.plant-card h3{
+color:#1ba321;
+margin-top:10px;
+}
+
+.plant-card button{
+background:#1ba321;
+border:none;
+padding:10px 15px;
+border-radius:6px;
+color:white;
+cursor:pointer;
+}
+/* ========================
+PLANT TREE PAGE
+======================== */
+
+.tree-desc{
+text-align:center;
+margin-bottom:20px;
+font-size:18px;
+}
+
+/* grass garden */
+
+.garden{
+
+width:90%;
+height:500px;
+
+margin:30px auto;
+
+background:url("https://images.unsplash.com/photo-1500382017468-9049fed747ef")
+center/cover;
+
+border-radius:15px;
+
+position:relative;
+
+overflow:hidden;
+
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+
+}
+
+/* tree plant */
+
+.tree{
+
+position:absolute;
+
+text-align:center;
+
+}
+
+.tree img{
+
+width:60px;
+
+}
+
+/* name tag */
+
+.tag{
+
+background:white;
+
+padding:4px 8px;
+
+border-radius:5px;
+
+font-size:12px;
+
+margin-top:4px;
+
+box-shadow:0 2px 5px rgba(0,0,0,0.2);
+
+}
+
+/* buttons */
+
+.tree-buttons{
+
+text-align:center;
+
+margin-top:20px;
+
+}
+
+.tree-buttons button{
+
+background:#1ba321;
+
+border:none;
+
+padding:12px 18px;
+
+margin:8px;
+
+color:white;
+
+border-radius:8px;
+
+cursor:pointer;
+
+font-size:16px;
+
+transition:0.3s;
+
+}
+
+.tree-buttons button:hover{
+
+background:#1ba321;
+
+}
+/* =====================
+CART PAGE
+===================== */
+
+.cart-container{
+display:flex;
+flex-direction: column;
+justify-content:center;
+width:100%;
+padding:10px;
+
+flex-wrap:wrap;
+
+}
+.cart-item{
+width:90%;
+margin:15px auto;
+padding:15px;
+background:white;
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.cart-item img{
+width:70px;
+height:70px;
+object-fit:cover;
+border-radius:8px;
+}
+
+
+.cart-details h3{
+
+color:#1ba321;
+
+}
+
+.qty{
+
+display:flex;
+
+align-items:center;
+
+margin:10px 0;
+
+}
+
+.qty button{
+
+width:30px;
+
+height:30px;
+
+background:#1ba321;
+
+color:white;
+
+border:none;
+
+border-radius:5px;
+
+cursor:pointer;
+
+}
+
+.qty span{
+
+margin:0 10px;
+
+font-weight:bold;
+
+}
+
+.remove{
+
+background:red;
+
+color:white;
+
+border:none;
+
+padding:6px 10px;
+
+border-radius:5px;
+
+cursor:pointer;
+
+}
+
+.cart-summary{
+width:85%;
+margin:20px auto;
+text-align:center;
+background:white;
+padding:20px;
+border-radius:12px;
+}
+
+@media (max-width:768px){
+
+.cart-item{
+flex-direction:row;
+width:90%;
+}
+
+.cart-summary{
+width:85%;
+}
+
+}
+
+.order-btn{
+
+margin-top:20px;
+
+padding:12px 20px;
+
+background:#1ba321;
+
+border:none;
+
+color:white;
+
+border-radius:6px;
+
+font-size:16px;
+
+cursor:pointer;
+
+}
+
+.order-btn:hover{
+
+background:#1ba321;
+
+}
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+font-size:22px;
+font-weight:bold;
+}
+
+.logo img{
+height:50px;
+width:50px;
+border-radius:50%;
+object-fit:cover;
+}
